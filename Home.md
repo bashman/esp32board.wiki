@@ -5,4 +5,4 @@ Welcome to the esp32board wiki!
 * stm32 Blue Pill board, footprint/3d model for esp32development board, not for single chip.
 * Consider adding an adjustable negative voltage source. 
 * Consider adding 2 adjustable voltage references, one positive and one negative. ¿?¿?¿?
-
+* Consider using an op-amp that works with 3.3v 
